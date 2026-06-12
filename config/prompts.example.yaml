@@ -1,0 +1,8 @@
+# Copy this file to prompts.yaml (gitignored) and fill in your actual prompts.
+# These values get injected into workflow.json placeholders at runtime.
+
+positive_prompt: >
+  example subject, full body shot, studio lighting, photorealistic, 8k, masterpiece
+
+negative_prompt: >
+  low quality, blurry, bad anatomy, deformed, extra limbs, watermark, text, cartoon

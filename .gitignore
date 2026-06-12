@@ -1,0 +1,29 @@
+# Local config with real prompts / paths -- never commit
+config/prompts.yaml
+config/models.yaml
+config/training_paths.yaml
+
+# Generated/output files
+workflows/workflow.generated.json
+training/kohya_config.generated.json
+output/
+*.png
+*.mp4
+*.jpg
+*.jpeg
+
+# Model weights -- never commit, too large for git
+*.safetensors
+*.ckpt
+*.pt
+*.bin
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+venv/
+
+# OS
+.DS_Store
+Thumbs.db

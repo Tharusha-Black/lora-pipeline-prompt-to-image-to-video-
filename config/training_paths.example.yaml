@@ -1,0 +1,8 @@
+# Copy this file to training_paths.yaml (gitignored) and set your
+# local paths. These get substituted into kohya_config.template.json
+# by scripts/run_training.py to produce a ready-to-use Kohya config.
+
+sdxl_base_checkpoint_path: "/path/to/sd_xl_base_1.0.safetensors"
+train_data_dir: "/path/to/your/dataset"
+output_dir: "/path/to/lora/output"
+output_name: "my_lora"

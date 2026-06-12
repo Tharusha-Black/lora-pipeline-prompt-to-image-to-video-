@@ -1,0 +1,22 @@
+# Copy this file to models.yaml and adjust filenames/paths to match
+# what's installed in your ComfyUI models/ directory.
+# Filenames are used as-is in the workflow (ComfyUI resolves them
+# relative to its own models/<type>/ folders).
+
+checkpoints:
+  sdxl_base: sd_xl_base_1.0.safetensors
+  sdxl_refiner: sd_xl_refiner_1.0.safetensors
+  svd: SVD/svd_xt.safetensors
+
+clip_vision:
+  svd_clip_vision: clip_vision_h.safetensors
+
+lora:
+  subject_lora: actress_01.safetensors
+  lora_strength_model: 1.0
+  lora_strength_clip: 1.0
+
+# ComfyUI server connection
+comfyui:
+  host: 127.0.0.1
+  port: 8188
